@@ -1,0 +1,1 @@
+Reproduction for https://github.com/TanStack/router/issues/4651
